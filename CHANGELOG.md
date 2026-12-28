@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.15.0-draft — 2026-12-29
+
+- Published Chapters 1–6, one appendix, and a page on planned chapters in one
+  300-page PDF. This is the first release of all six chapters together.
+- Changed the subtitle to *Approximate Dynamic Programming, Reinforcement
+  Learning, and Online Planning*. Lookahead is the main form of online planning
+  in the book.
+- Revised all six chapters. Notation and terms now agree across chapters, and
+  the text is about 9% shorter.
+- Added a slalom case shared by Chapters 4 and 6, with approximate PI, online
+  planning, PPO, TD3, and SAC.
+- Redrew many figures. Some figure and table numbers differ from the units
+  released earlier.
+- Rewrote the preface and How to Read This Book.
+- Section numbers cited from Bertsekas (2019) follow the draft of February 13,
+  2019, as the bibliography states.
+- All earlier PDFs and their URLs remain unchanged.
+
 ## Digest — 2026-12-29
 
 - Published *Digest: selected parts for a first study*, a 47-page PDF with
