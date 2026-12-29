@@ -1,5 +1,18 @@
 # Changelog
 
+## Digest, version 2, and lecture slides — 2026-12-29
+
+- Published version 2 of the digest, a 61-page PDF. It starts more sections with
+  an example, shows in each chapter which part of the Bellman equation changes,
+  and adds a short summary to each chapter. Equations, check problems, and
+  textbook numbers are those of the first version.
+- Digest sections that moved: the map of methods is now 3.5 (before 3.1), and
+  the slalom is now 3.6 (before 3.5).
+- Published the slides of *Learning-Based Control in Seven Hours* as seven PDFs.
+  Their section numbers are those of the digest, version 2.
+- The first version of the digest and all other PDFs and their URLs remain
+  unchanged.
+
 ## 0.15.0-draft — 2026-12-29
 
 - Published Chapters 1–6, one appendix, and a page on planned chapters in one
