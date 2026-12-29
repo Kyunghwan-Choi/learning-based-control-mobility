@@ -1,5 +1,13 @@
 # Changelog
 
+## Digest — 2026-12-29
+
+- Published *Digest: selected parts for a first study*, a 47-page PDF with
+  selected parts of Chapters 1–6 and check problems.
+- The digest uses the numbers of a newer working copy of the textbook. They can
+  differ from those in the chapter PDFs released up to 0.14.0-draft.
+- All chapter PDFs and their URLs remain unchanged.
+
 ## 0.14.0-draft — 2026-11-26
 
 - Published Chapter 6, Part II, *Approximation in Policy Space*, covering
